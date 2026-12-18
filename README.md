@@ -69,4 +69,4 @@ or pull requests.
 
 ## License
 
-MIT © 2026 SaifMHAlrefay
+MIT © 2026 Saif Alrefay
